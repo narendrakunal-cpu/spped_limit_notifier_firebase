@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53678328682",
+    "project_id": "speedlimitnotifierfirebase",
+    "storage_bucket": "speedlimitnotifierfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53678328682:android:4321771810dd0c73d37313",
+        "android_client_info": {
+          "package_name": "com.example.speedlimit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW5wHR8ea809Z-sTmqanZeDZEPMSYNMEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
